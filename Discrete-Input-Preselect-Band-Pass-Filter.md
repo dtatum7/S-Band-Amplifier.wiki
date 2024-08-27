@@ -1,3 +1,8 @@
+# Input Band Pass Filter Design Goals
+
+* Low loss in the passband to minimize impact to system noise figure
+* Enough selectivity to minimize the impact of out-of-band interferers
+
 # COTS Filter Technology Overview
 
 ![image](https://github.com/user-attachments/assets/f7ca026b-e948-4a23-ac32-856247e69975)
