@@ -25,7 +25,7 @@ Use the LC filter design tool so nicely created by the folks at Marki Microwave:
 
 [https://markimicrowave.com/technical-resources/tools/lc-filter-design-tool/](https://markimicrowave.com/technical-resources/tools/lc-filter-design-tool/)
 
-![image](https://github.com/user-attachments/assets/b25fee1a-a829-4872-b11c-81ce03449a0e)
+![image](https://github.com/user-attachments/assets/6183eb2d-175d-4acf-84d0-11a4b2f7a225)
 
 1. Create a 3rd order elliptic low pass filter
 1. Pick “Series First” because it lays out nice
