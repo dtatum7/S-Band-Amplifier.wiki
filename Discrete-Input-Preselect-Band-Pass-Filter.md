@@ -2,7 +2,7 @@
 
 ![image](https://github.com/user-attachments/assets/f7ca026b-e948-4a23-ac32-856247e69975)
 
-## Similar application COTS filter categories LTCC, coaxial, and lumped element designs.
+**Similar application COTS filter categories LTCC, coaxial, and lumped element designs.**
 
 * LTCC – compact size, 1-2 dB loss, 35-40 dB rejection, cheap, high availability
 
