@@ -1,3 +1,9 @@
+# Matching Network Design Goals
+
+* Optimize matching network bandwidth and loss
+* Improve manufacturability
+* Validate performance on required Rogers RO4350B substrate
+
 # Vendor Evaluation PCB Performance
 
 The Qorvo TQP7M9103 is a 1W high linearity amplifier in SOT-89 package used as an example.
