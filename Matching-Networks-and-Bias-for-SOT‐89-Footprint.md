@@ -49,7 +49,7 @@ Fill in the simulation with practical microstrip models and retune as necessary
 
 ![image](https://github.com/user-attachments/assets/c8a519b1-8265-4e66-92cd-8fab8ae14279)
 
-# Schematic Capture in KiCad
+## Schematic Capture in KiCad
 
 * Use values from simulation in KiCad schematic capture
 * Include value, manufacturer, and part number in symbol
@@ -79,7 +79,7 @@ R2 added to design to dissipate RF power that leaks through the inductor L5 and 
 
 Do not fit R3, R4 other than to see impact to performance
 
-# PCB Layout in KiCad
+## PCB Layout in KiCad
 
 * Keep soldermask off of RF transmission lines
 * Place components neatly on a 10 mil grid
