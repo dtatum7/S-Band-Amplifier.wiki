@@ -38,11 +38,11 @@ Use values from filter design tool as prototype in s-parameter simulation includ
 
 ![image](https://github.com/user-attachments/assets/304dae61-74ad-4d5e-a2ac-72e0f4597d5a)
 
-1. Substrate definition
-1. Practical microstrip sizes and lengths
-1. Capacitor loss
-1. Inductor model
-1. Grounding through vias
+* Substrate definition
+* Practical microstrip sizes and lengths
+* Capacitor loss
+* Inductor model
+* Grounding through vias
 
 ## Schematic Capture in KiCad
 
