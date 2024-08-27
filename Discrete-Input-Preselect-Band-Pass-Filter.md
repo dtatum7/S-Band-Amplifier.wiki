@@ -20,7 +20,8 @@
 
 ## Prototype Initial Values
 
-Use the LC filter design tool so nicely created by the folks at Marki Microwave: 
+Use the LC filter design tool so nicely created by the folks at Marki Microwave:
+
 [https://markimicrowave.com/technical-resources/tools/lc-filter-design-tool/](https://markimicrowave.com/technical-resources/tools/lc-filter-design-tool/)
 
 ![image](https://github.com/user-attachments/assets/fb7305f7-538d-40db-b4ba-5884777fcbd9)
