@@ -1,3 +1,8 @@
+# Output Low-Pass Filter Design Goals
+
+* Low loss in the pass band
+* High 2nd harmonic rejection
+
 # COTS Filter Technology Overview
 
 ![image](https://github.com/user-attachments/assets/dda984d1-cc65-4e5f-ab1b-508c8149e4e4)
