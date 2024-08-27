@@ -64,13 +64,17 @@ https://www5.cadence.com/awr-tx-line-calculator.html
 
 **Microstrip Calculator**
 
-Input the design dielectric constant and loss tangent for Rogers RO4350B. Good conductors such as gold, silver, or copper don't appreciably affect results. Input impedance, frequency, electrical length, dielectric height (H), and plating thickness (T). Note both 0.5oz and 1oz plating thickness produce ~43mil width transmission line.
+Input the design dielectric constant and loss tangent for Rogers RO4350B. Good conductors such as gold, silver, or copper don't appreciably affect results.
+
+Input impedance, frequency, electrical length, dielectric height (H), and plating thickness (T). Note both 0.5oz and 1oz plating thickness produce ~43mil width transmission line.
 
 ![image](https://github.com/user-attachments/assets/007c0ca4-1e06-403c-875f-26c43c9dbf82)
 
 **Grounded Coplanar Waveguide Calculator**
 
-Input the design dielectric constant, loss tangent, input impedance, frequency, electrical length, dielectric height (H), and plating thickness (T) used in the microstrip calculation, and vary the gap (G). In this case, gaps <34mils begin to reduce the characteristic impedance of the transmission line with edge coupling to the top ground, so we'll use a 34mil gap to accommodate 0603 shunt components.
+Input the design dielectric constant, loss tangent, input impedance, frequency, electrical length, dielectric height (H), and plating thickness (T) used in the microstrip calculation, and vary the gap (G).
+
+In this case, gaps <34mils begin to reduce the characteristic impedance of the transmission line with edge coupling to the top ground, so we'll use a 34mil gap to accommodate 0603 shunt components.
 
 ![image](https://github.com/user-attachments/assets/5b9df36b-6dfb-4193-b4be-2dc98ea79d3b)
 
