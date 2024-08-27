@@ -54,7 +54,7 @@ Use values from simulation in KiCad schematic capture:
 * Include value, manufacturer, and part number in symbol
 * Use common footprint with appropriate 3D body for discrete R, L, and C
 
-![image](https://github.com/user-attachments/assets/41099e79-19fb-4f59-b59a-aba0d300414f)
+![image](https://github.com/user-attachments/assets/c586f209-fd6d-4758-9125-e940f099b9b9)
 
 ## PCB Layout in KiCad
 
