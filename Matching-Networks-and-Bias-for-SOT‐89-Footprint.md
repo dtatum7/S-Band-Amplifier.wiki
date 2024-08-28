@@ -87,12 +87,12 @@ Do not fit R3, R4 other than to see impact to performance
 
 ## PCB Layout in KiCad
 
+![image](https://github.com/user-attachments/assets/bd8512b4-ea06-4d91-a44f-8d2e2ff371d0)
+
 * Keep soldermask off of RF transmission lines
 * Place components neatly on a 10 mil grid
 * Use dense stitching vias along transmission line(15 mil via, 40 mil spacing used in this design)
 * Place via at shunt component ground pads
 * Add scale referenced to U1 leads for matching network capacitor placement
-
-![image](https://github.com/user-attachments/assets/bd8512b4-ea06-4d91-a44f-8d2e2ff371d0)
 
 ![image](https://github.com/user-attachments/assets/f3a85676-6232-4ed2-b55c-89fb8413702e)
