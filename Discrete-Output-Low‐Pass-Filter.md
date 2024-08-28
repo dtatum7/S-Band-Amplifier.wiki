@@ -15,7 +15,7 @@
 
 * MMIC – small size, <2 dB loss, ~25 dB rejection, +37 dBm power, medium cost, high availability
 
-![image](https://github.com/user-attachments/assets/dd704c2a-7ef7-409b-8ad0-f32f87d2675e)
+![image](https://github.com/user-attachments/assets/dc81b12b-155c-4838-9893-fff9d5be061b)
 
 # Discrete Output Low-Pass Filter Design
 
