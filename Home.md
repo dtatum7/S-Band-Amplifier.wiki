@@ -4,4 +4,4 @@ This guide is to design a prototype 1W amplifier for 2200-2400MHz S-band SATCOM 
 
 The design facilitates discrete input preselect band pass filter, matching network and bias for SOT-89 footprint, and discrete output low pass filter prototypes.
 
-![image](https://github.com/user-attachments/assets/e63e1eb3-4b74-4813-b2c4-00e6dac0bff0)
+![S-Band_1W_R1](https://github.com/user-attachments/assets/6ab42d81-f6d1-4e11-9561-0de94ed9e4da)
