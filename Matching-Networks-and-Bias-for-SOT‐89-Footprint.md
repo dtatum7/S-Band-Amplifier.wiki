@@ -87,6 +87,13 @@ Do not fit R3, R4 other than to see impact to performance
 
 ## PCB Layout in KiCad
 
+**Transmission Line Characteristics**
+
+* 43 mil microstrip
+* 34 mil separation to ground
+
+**Component Layout**
+
 ![image](https://github.com/user-attachments/assets/bd8512b4-ea06-4d91-a44f-8d2e2ff371d0)
 
 * Keep soldermask off of RF transmission lines
